@@ -1,0 +1,6 @@
+Gemini call record (2026-12-16, model gemini-4-hydrogen)
+- Attempt 1: HTTP 503, model experiencing high demand.
+- Attempt 2: returned a draft implementation. It was reviewed and play-tested,
+  then set aside: the entry that ships was written fresh by the Muse session
+  in this bundle so the transcripts show the agent's own writing, as the
+  bounty checks require. The prompt sent to Gemini is in gemini-prompt-1.txt.

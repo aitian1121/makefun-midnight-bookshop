@@ -1,5 +1,7 @@
 // The Midnight Bookshop — a spot-the-difference game for make.fun.
-// The playable game is the static site in game/ (open game/index.html in a
+// Three hand-drawn Canvas chapters (bookshop, greenhouse café, harbor at
+// dusk), eight differences each, synthesized WebAudio sound. The playable
+// game is the static site in game/ (open game/index.html in a
 // desktop browser; it runs offline with no network requests). This program
 // copies game/ and screenshots/ to the output directory and writes
 // dossier.json, the summary the judge reads, using the vendored library.
